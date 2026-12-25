@@ -6,10 +6,10 @@ I design and ship full-stack products end to end: API design, data modelling, pa
 
 ## 🔭 What I'm working on
 
-- **Trainable**, a multi-app fitness platform (admin panel plus venue owner, trainer and user mobile apps) that I architected and lead.
-  - Claude-powered agents with tool calling, running through the same role-scoped backend services as the app
+- **Trainable**, a multi-app fitness platform (React web portals for admin, venue owners and companies, plus trainer and user React Native apps, live on the App Store and Google Play) that I architected and lead.
+  - Four Claude assistants: a hybrid-RAG concierge, a gym coach, and trainer and venue assistants whose proposed actions run only after user confirmation
   - Wearable data (Thryve) turned into AI-generated wellness insights
-  - Stripe, Apple Pay, Google Pay and in-app purchases, with subscriptions and webhooks
+  - Stripe (Apple Pay, Google Pay, webhooks, Connect payouts in AED) and RevenueCat subscriptions
   - Amplitude funnels and Customer.io retention offers, which increased package purchases by 70%
   - Meta SDK app events for ad attribution, plus a Telegram chat bot
 
@@ -36,6 +36,7 @@ I design and ship full-stack products end to end: API design, data modelling, pa
 
 ## 🤝 Let's connect
 
+- Portfolio: [khawerali.vercel.app](https://khawerali.vercel.app)
 - LinkedIn: [linkedin.com/in/khawer95](https://www.linkedin.com/in/khawer95)
 - Email: khawerali29@gmail.com
 
