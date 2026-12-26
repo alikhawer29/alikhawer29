@@ -1,6 +1,6 @@
 # Hi, I'm Khawer Ali 👋
 
-**Senior Software Engineer & Technical Lead** based in Karachi, Pakistan, with 8+ years of experience building SaaS platforms, ERP systems and mobile apps for clients in the UAE and UK.
+**Senior Software Engineer & Technical Lead** based in Karachi, Pakistan, with 7+ years of experience building SaaS platforms, ERP systems and mobile apps for clients in the UAE and UK.
 
 I design and ship full-stack products end to end: API design, data modelling, payments, mobile apps, analytics and deployment. Lately I have been focused on **AI agents in production**.
 
